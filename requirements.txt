@@ -1,2 +1,2 @@
-platformdirs==4.14.10
+platformdirs==4.15.0
 pyglet==2.1.19
